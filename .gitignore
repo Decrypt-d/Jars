@@ -1,0 +1,12 @@
+Library
+Temp
+Obj
+Build
+Logs
+.vscode
+.utmp
+Jars.apk
+
+
+Jars_BackUpThisFolder_ButDontShipItWithYourGame
+Jars_BurstDebugInformation_DoNotShip
